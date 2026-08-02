@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizlilik Politikası — Journey: Light &amp; Darkness</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbf9f5;
+    --ink: #1c1712;
+    --ink-dim: #55493a;
+    --accent: #8a6a1f;
+    --rule: #e2d8c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14100c;
+      --ink: #eee6d8;
+      --ink-dim: #b9ac97;
+      --accent: #d3af5c;
+      --rule: #332b1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+  header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; }
+  .eyebrow {
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  h1 { font-size: 2rem; margin: 0 0 0.4rem; }
+  .updated { color: var(--ink-dim); font-size: 0.92rem; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.4rem 0 0.8rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.02rem; margin: 1.4rem 0 0.5rem; color: var(--accent); }
+  p, li { color: var(--ink-dim); max-width: 68ch; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-family: -apple-system, "Segoe UI", system-ui, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-dim); }
+  code {
+    font-family: "SF Mono", Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--rule);
+    padding: 0.05rem 0.35rem;
+    border-radius: 3px;
+  }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: 0.88rem; color: var(--ink-dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow" lang="en">Journey: Light &amp; Darkness</div>
+    <h1>Gizlilik Politikası</h1>
+    <div class="updated">Son güncelleme: 1 Ağustos 2026 · <a href="privacy-policy.html">English</a></div>
+  </header>
+
+  <p>Bu politika, Journey: Light &amp; Darkness ("Uygulama", "biz") tarafından hangi verilerin, neden toplandığını ve bunları nasıl kontrol edebileceğinizi açıklar. Uygulama bağımsız bir geliştirici tarafından geliştirilmiştir ve Google Play üzerinden sunulur.</p>
+
+  <h2>1. Topladığımız Veriler</h2>
+
+  <h3>Hesap bilgileri</h3>
+  <p>İlerlemenizi cihazlar arasında kaydedebilmek için Uygulama, Firebase Authentication kullanır. Giriş yönteminize bağlı olarak:</p>
+  <table>
+    <tr><th>Giriş yöntemi</th><th>Toplanan veri</th></tr>
+    <tr><td>Misafir (anonim)</td><td>Rastgele üretilmiş bir cihaz kimliği. Kişisel bilgi yok.</td></tr>
+    <tr><td>E-posta &amp; şifre</td><td>Sağladığınız e-posta adresi ve şifre (şifre bize hiçbir zaman görünmez — tamamen Firebase Authentication tarafından işlenir).</td></tr>
+    <tr><td>Google ile Giriş</td><td>Google'ın izin verdiği ölçüde, Google hesabınızın temel profil bilgileri (ad, e-posta adresi, profil fotoğrafı URL'si).</td></tr>
+  </table>
+
+  <h3>Oyun ilerleme verisi</h3>
+  <p>Oyun içi profiliniz — karakter adı, kat ilerlemesi, istatistikler, envanter, verdiğiniz kararlar ve benzeri oynanış verileri — hesabınıza bağlı olarak Firebase Firestore'da saklanır, böylece ilerlemeniz cihazlar arasında senkronize edilebilir. Bu veri, oyunun açıkça diğer oyunculara gösterdiği durumlar dışında (örneğin bir liderlik tablosunda seçtiğiniz görünen ad, veya yayınlamayı tercih ettiğiniz bir düello profili) paylaşılmaz.</p>
+
+  <h3>Analitik ve çökme raporları</h3>
+  <p>Uygulama, kullanımını anlamak ve çökmeleri teşhis etmek için Firebase Analytics ve Firebase Crashlytics kullanır. Bu; cihaz bilgilerini (model, işletim sistemi sürümü), uygulama kullanım olaylarını (örn. hangi ekranların ziyaret edildiği, oturum süresi) ve çökme yığın izlerini kapsar. Bu veri sizi kişisel olarak tanımlamak için kullanılmaz.</p>
+
+  <h3>Reklamcılık</h3>
+  <p>Uygulama, oyun içi ödül karşılığında izlemeyi tercih edebileceğiniz isteğe bağlı ödüllü video reklamları Google AdMob aracılığıyla gösterir. AdMob, cihaz kimliklerini (Android Reklam Kimliği gibi) toplayabilir ve bunları reklam sunumu, sıklık sınırlaması ve — bölgeniz ve ayarlarınızın izin verdiği ölçüde — reklam kişiselleştirmesi için kullanabilir. Google'ın bu veriyi nasıl işlediği için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası'na</a> bakın.</p>
+
+  <h3>Uygulama içi satın almalar</h3>
+  <p>Satın almalar tamamen Google Play Billing tarafından işlenir. Ödeme bilgilerinizi (kart numaraları vb.) almayız veya saklamayız — işlemi Google gerçekleştirir ve Uygulamaya yalnızca neyin satın alındığını bildirir, böylece ilgili oyun içi ödül verilebilir.</p>
+
+  <h2>2. Bu Veriyi Neden Topluyoruz</h2>
+  <ul>
+    <li>Bir hesap oluşturmanızı ve yeni bir cihazda veya yeniden yüklemede dahil olmak üzere ilerlemenizin kaydedilmesini sağlamak için.</li>
+    <li>Katılmayı tercih ettiğiniz isteğe bağlı sosyal/rekabetçi özellikleri (liderlik tabloları, guild'ler, düellolar) çalıştırmak için.</li>
+    <li>Oyunun hangi bölümlerinin iyi çalıştığını anlamak ve hataları düzeltmek için.</li>
+    <li>Uygulamanın ücretsiz oyun modelini isteğe bağlı ödüllü reklamlar ve uygulama içi satın almalarla desteklemek için.</li>
+  </ul>
+
+  <h2>3. Veri Paylaşımı</h2>
+  <p>Verinizi satmıyoruz. Veri, her biri kendi gizlilik politikası kapsamında işlem yapan şu üçüncü taraf hizmetler tarafından işlenir:</p>
+  <ul>
+    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase</a> (Authentication, Firestore, Analytics, Crashlytics, Remote Config) — Google</li>
+    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a> — Google</li>
+    <li><a href="https://support.google.com/googleplay/answer/12328962" target="_blank" rel="noopener">Google Play Billing</a> — Google</li>
+  </ul>
+
+  <h2>4. Seçimleriniz</h2>
+  <p>Hesabınızı ve tüm ilişkili oyun verilerinizi istediğiniz zaman Uygulama içinden silebilirsiniz: <strong>Ayarlar → Hesap → Hesabı Sil</strong>. Bu, profilinizi sistemlerimizden kalıcı olarak kaldırır. Hesap silindikten sonra elimizde kalabilecek veriler hakkında sorularınız varsa aşağıdaki bilgilerle bize ulaşın.</p>
+
+  <h2>5. Çocukların Gizliliği</h2>
+  <p>Journey: Light &amp; Darkness, stilize fantastik şiddet içerir ve çocuklara yönelik değildir. 13 yaşından küçüklerin kullanımına yönelik değildir ve 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi sağladığını düşünüyorsanız lütfen bizimle iletişime geçin, bu bilgiyi kaldıracağız.</p>
+
+  <h2>6. Veri Güvenliği</h2>
+  <p>Oyun verisi, yalnızca kendi hesabınızın verisine erişimi kısıtlayan Firebase Security Rules ile korunur. Hiçbir iletim veya saklama yöntemi %100 güvenli değildir, ancak bilgilerinizi korumak için makul, sektör standardı önlemler alıyoruz.</p>
+
+  <h2>7. Bu Politikadaki Değişiklikler</h2>
+  <p>Uygulama geliştikçe bu politikayı güncelleyebiliriz. Önemli değişiklikler, yukarıdaki "Son güncelleme" tarihinin güncellenmesiyle yansıtılacaktır. Bir değişiklikten sonra Uygulamayı kullanmaya devam etmeniz, güncellenen politikanın kabulü anlamına gelir.</p>
+
+  <h2>8. İletişim</h2>
+  <p>Bu politika veya verileriniz hakkındaki sorularınızı şu adrese gönderebilirsiniz: <a href="mailto:mcanererdem@gmail.com">mcanererdem@gmail.com</a></p>
+
+  <footer>Journey: Light &amp; Darkness — bağımsız bir geliştirici tarafından geliştirilmiş Android oyunu. · <a href="privacy-policy.html">English</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Journey: Light &amp; Darkness</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbf9f5;
+    --ink: #1c1712;
+    --ink-dim: #55493a;
+    --accent: #8a6a1f;
+    --rule: #e2d8c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14100c;
+      --ink: #eee6d8;
+      --ink-dim: #b9ac97;
+      --accent: #d3af5c;
+      --rule: #332b1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+  header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; }
+  .eyebrow {
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  h1 { font-size: 2rem; margin: 0 0 0.4rem; }
+  .updated { color: var(--ink-dim); font-size: 0.92rem; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.4rem 0 0.8rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.02rem; margin: 1.4rem 0 0.5rem; color: var(--accent); }
+  p, li { color: var(--ink-dim); max-width: 68ch; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-family: -apple-system, "Segoe UI", system-ui, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-dim); }
+  code {
+    font-family: "SF Mono", Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--rule);
+    padding: 0.05rem 0.35rem;
+    border-radius: 3px;
+  }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: 0.88rem; color: var(--ink-dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Journey: Light &amp; Darkness</div>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: August 1, 2026 · <a href="gizlilik-politikasi.html">Türkçe</a></div>
+  </header>
+
+  <p>This policy explains what data Journey: Light &amp; Darkness ("the App", "we", "us") collects, why, and how you can control it. The App is developed by an independent developer and is available on Google Play.</p>
+
+  <h2>1. Data We Collect</h2>
+
+  <h3>Account information</h3>
+  <p>To save your progress across devices, the App uses Firebase Authentication. Depending on how you sign in:</p>
+  <table>
+    <tr><th>Sign-in method</th><th>Data collected</th></tr>
+    <tr><td>Guest (anonymous)</td><td>A randomly generated device identifier. No personal information.</td></tr>
+    <tr><td>Email &amp; password</td><td>The email address and password you provide (password is never visible to us — it is handled entirely by Firebase Authentication).</td></tr>
+    <tr><td>Google Sign-In</td><td>Your Google account's basic profile (name, email address, profile photo URL), as permitted by Google.</td></tr>
+  </table>
+
+  <h3>Game progress data</h3>
+  <p>Your in-game profile — character name, floor progress, stats, inventory, choices made, and similar gameplay data — is stored in Firebase Firestore, tied to your account, so your progress can sync across devices. This data is not shared with other players except where the game explicitly shows it to them (for example, a chosen in-game display name on a leaderboard, or a duel profile you choose to publish).</p>
+
+  <h3>Analytics and crash reports</h3>
+  <p>The App uses Firebase Analytics and Firebase Crashlytics to understand how the App is used and to diagnose crashes. This includes device information (model, OS version), app usage events (e.g. which screens are visited, session length), and crash stack traces. This data is not used to identify you personally.</p>
+
+  <h3>Advertising</h3>
+  <p>The App shows optional rewarded video ads via Google AdMob, which you can choose to watch in exchange for in-game rewards. AdMob may collect device identifiers (such as the Android Advertising ID) and use them for ad delivery, frequency capping, and — where permitted by your region and settings — ad personalization. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> for how Google handles this data.</p>
+
+  <h3>In-app purchases</h3>
+  <p>Purchases are processed entirely by Google Play Billing. We do not receive or store your payment details (card numbers, etc.) — Google handles the transaction and informs the App only of what was purchased, so the corresponding in-game reward can be granted.</p>
+
+  <h2>2. Why We Collect This Data</h2>
+  <ul>
+    <li>To let you create an account and keep your progress saved, including across a new device or reinstall.</li>
+    <li>To operate optional social/competitive features you choose to participate in (leaderboards, guilds, duels).</li>
+    <li>To understand which parts of the game are working well and to fix bugs.</li>
+    <li>To support the App's free-to-play model through optional rewarded ads and in-app purchases.</li>
+  </ul>
+
+  <h2>3. Data Sharing</h2>
+  <p>We do not sell your data. Data is processed by the following third-party services, each acting under their own privacy policy:</p>
+  <ul>
+    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase</a> (Authentication, Firestore, Analytics, Crashlytics, Remote Config) — Google</li>
+    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a> — Google</li>
+    <li><a href="https://support.google.com/googleplay/answer/12328962" target="_blank" rel="noopener">Google Play Billing</a> — Google</li>
+  </ul>
+
+  <h2>4. Your Choices</h2>
+  <p>You can delete your account and all associated game data at any time from within the App: <strong>Settings → Account → Delete Account</strong>. This permanently removes your profile from our systems. If you have questions about data we may still hold after account deletion, contact us using the details below.</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>Journey: Light &amp; Darkness contains stylized fantasy violence and is not directed at children. It is not intended for use by anyone under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will remove it.</p>
+
+  <h2>6. Data Security</h2>
+  <p>Game data is protected by Firebase Security Rules restricting access to your own account's data. No method of transmission or storage is 100% secure, but we take reasonable, industry-standard measures to protect your information.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>We may update this policy as the App evolves. Material changes will be reflected by updating the "Last updated" date above. Continued use of the App after a change constitutes acceptance of the revised policy.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy or your data can be sent to: <a href="mailto:mcanererdem@gmail.com">mcanererdem@gmail.com</a></p>
+
+  <footer>Journey: Light &amp; Darkness — an independently developed Android game. · <a href="gizlilik-politikasi.html">Türkçe</a></footer>
+</div>
+</body>
+</html>
