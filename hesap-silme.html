@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hesabınızı Silin — Journey: Light &amp; Darkness</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbf9f5;
+    --ink: #1c1712;
+    --ink-dim: #55493a;
+    --accent: #8a6a1f;
+    --rule: #e2d8c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14100c;
+      --ink: #eee6d8;
+      --ink-dim: #b9ac97;
+      --accent: #d3af5c;
+      --rule: #332b1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+  header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; }
+  .eyebrow {
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  h1 { font-size: 2rem; margin: 0 0 0.4rem; }
+  .updated { color: var(--ink-dim); font-size: 0.92rem; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.4rem 0 0.8rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.02rem; margin: 1.4rem 0 0.5rem; color: var(--accent); }
+  p, li { color: var(--ink-dim); max-width: 68ch; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-family: -apple-system, "Segoe UI", system-ui, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-dim); }
+  code {
+    font-family: "SF Mono", Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--rule);
+    padding: 0.05rem 0.35rem;
+    border-radius: 3px;
+  }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: 0.88rem; color: var(--ink-dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Journey: Light &amp; Darkness</div>
+    <h1>Hesabınızı Silin</h1>
+    <div class="updated">Son güncelleme: 31 Aralık 2026 · <a href="delete-account.html">English</a></div>
+  </header>
+  <p>Bu sayfa, <strong>mcanererdem</strong> tarafından geliştirilen Android oyunu <strong>Journey: Light &amp; Darkness</strong> (paket <code>com.mcanererdem.journey</code>) için hesap ve veri silme kaynağıdır.</p>
+  <p>Oturum açılmış bir hesabı oyun içinden silebilirsiniz. Oyun yüklü değilse silme talebini bu sayfadaki yoldan iletebilirsiniz. Misafirlerin hesabı yoktur; verileri cihazda kalır.</p>
+
+  <h2 id="talep">Silme talebi</h2>
+  <p>Oyun hâlâ yüklüyse aşağıdaki oyun içi adımları kullanın. Oturum açılmış hesabı silmenin en hızlı yolu budur.</p>
+  <p>Oyunu kaldırdıysanız veya açamıyorsanız journey.light.darkness@gmail.com adresine <strong>Journey hesabımı silin</strong> konulu bir e-posta gönderin. İletiyi, giriş yaptığınız Google hesabından gönderin veya hangi Google hesabı e-postasının kullanıldığını yazın. Hesabın size ait olduğunu doğrulamanızı isteyebiliriz. Doğrulanan talebi 30 gün içinde tamamlarız. Parola göndermeyin.</p>
+  <p>Oyunu kaldırmış misafirlerin yazması gerekmez. Misafir ilerlemesi bizde saklanmaz.</p>
+
+  <h2>Oturum açılmış hesabı oyun içinden silme</h2>
+  <ol>
+    <li>Journey: Light &amp; Darkness oyununu açın ve Google ile oturumunuzun açık olduğundan emin olun.</li>
+    <li>Merkez’den <strong>Çadır</strong>’ı (Ayarları düzenle) açın. Sayfa başlığı <strong>OYUN AYARLARI</strong> olur.</li>
+    <li><strong>HESAP</strong> bölümünde <strong>HESABI SİL</strong> düğmesine dokunun.</li>
+    <li>Uyarıyı okuyun, <strong>SİL</strong> yazın, sonra <strong>Sil</strong>’e dokunun.</li>
+    <li>Giriş 3 dakikadan eskiyse aynı Google hesabıyla onaylayın. Vazgeçerseniz silme durur ve hiçbir şey silinmez.</li>
+  </ol>
+  <p>Silme başarılı olunca hesap, bulut kaydı, liderlik tablosu kayıtları ve haftalık katkı geçmişi, o cihazdaki ilerlemeyle birlikte kaldırılır. Oyun o cihazda yeni bir misafir başlatır. Silme geri alınamaz.</p>
+  <p>Bu yönergeleri Ayarlar → Gizlilik → Hesabını nasıl silersin bağlantısından da açabilirsiniz.</p>
+  <p>Bir adım başarısız olursa hesap durur ve yeniden deneyebilirsiniz. Silme bitene kadar otomatik yedekleme durur. Bu durumda çıkış, yarım kalmış kaydın yanlışlıkla geri yazılmaması için geri yüklemeden önce onay ister.</p>
+
+  <h2>Misafir oyuncular</h2>
+  <p>Misafirlerin Journey hesabı ve bulut kaydı yoktur. İlerleme yalnızca cihazda saklanır.</p>
+  <ol>
+    <li>Oyunu misafir olarak açın.</li>
+    <li>Merkez’den <strong>Çadır</strong>’ı açın.</li>
+    <li><strong>HESAP</strong> bölümünde <strong>VERİLERİMİ SİL</strong> düğmesine dokunun.</li>
+    <li><strong>SİL</strong> yazın, sonra <strong>Sil</strong>’e dokunun.</li>
+  </ol>
+  <p>Bu işlem o cihazdaki karakteri, günlüğü, ilerlemeyi ve ayarları kalıcı olarak siler. Dil seçimi kalır. Oyunu kaldırmak da misafir verisini cihazdan siler. Misafir için sunucularımızda silinecek bir kayıt yoktur.</p>
+  <p>Sonradan Google ile giriş yaparsanız bir hesap oluşur. Bundan sonra Verilerimi sil değil, Hesabı Sil kullanılır.</p>
+
+  <h2>Silinenler</h2>
+  <h3>Oturum açılmış hesap</h3>
+  <ul>
+    <li>Journey hesabı ve onun için tutulan giriş kaydı (girişte alınan e-posta adresi, ad, profil fotoğrafı bağlantısı ve Google hesap kimliği).</li>
+    <li>Bulut kaydı: karakter adı, kat, seviye, nitelikler, eşyalar, unvanlar, seçimler ve benzeri ilerleme.</li>
+    <li>Katıldıysanız liderlik tablosu kayıtları: üretilmiş herkese açık ad, taraf, kuşanılmış unvan, en yüksek kat, seviye ve haftalık puan.</li>
+    <li>O hesabın haftalık fraksiyon savaşı katkı geçmişi.</li>
+    <li>Silmeyi tamamlayan cihazda: karakter, günlük, ayarlar, zamanlanmış bildirimler ve önbellek. Dil seçimi kalır. O cihazdaki kullanım raporu onayı temizlenir ve Analytics kimliği sıfırlanır.</li>
+  </ul>
+  <h3>Misafir</h3>
+  <ul>
+    <li>O cihazdaki karakter, günlük, ilerleme, ayarlar, bildirimler ve önbellek. Dil seçimi kalır.</li>
+  </ul>
+
+  <h2>Kalanlar ve saklama süreleri</h2>
+  <table>
+    <tr><th>Veri</th><th>Ne olur</th></tr>
+    <tr><td>Haftalık fraksiyon savaşındaki taraf toplamları</td><td>Kalır. Bir tarafa eklenmiş puanlar durur. Toplam, bir oyuncuyu tanımlayan bilgi içermez.</td></tr>
+    <tr><td>İzin verdiyseniz kullanım raporları</td><td>Journey hesabına bağlı değildir. En fazla 14 ay tutulur, sonra Firebase Analytics tarafından kaldırılır.</td></tr>
+    <tr><td>İzin verdiyseniz çökme raporları</td><td>Journey hesabına bağlı değildir. Firebase Crashlytics bunları 90 gün tutar. Raporlar kapatılınca cihazdaki gönderilmemiş raporlar silinir.</td></tr>
+    <tr><td>Firebase yedekleri ve giriş günlükleri</td><td>Kopyalar, silmeden sonra Google Firebase sistemlerinde en fazla 180 gün kalabilir.</td></tr>
+    <tr><td>Başka bir cihazdaki kopya</td><td>Hesabı silmek bulut verisini kaldırır. Başka bir cihazdaki yerel kopya, o cihaz verisini silene veya oyun kaldırılana kadar durur. Bu kopya silinen bulut kaydını geri getirmez.</td></tr>
+    <tr><td>Bize gönderdiğiniz iletiler</td><td>Silme talebi e-postası, talep kapandıktan sonra en fazla 2 yıl tutulur.</td></tr>
+    <tr><td>Google Play satın alma geçmişi</td><td>İleride satın alma açılırsa Google Play kendi satın alma kaydını tutar. Journey ödeme kartı bilgilerinizi saklamaz. Bugünkü mağaza derlemesi satın alma sunmaz.</td></tr>
+  </table>
+
+  <h2>Yalnızca bazı verileri silme</h2>
+  <p>Hesabı koruyup liderlik tablosundan ayrılmak için: Merkez → Dünya Kapısı → Sıralama → Ayrıl. Bu işlem herkese açık adı ve sıralama kayıtlarını siler. Özel savaş puanları ve bulut kaydı kalır.</p>
+  <p>Kullanım ve çökme raporlarını durdurmak için: Ayarlar → Gizlilik → Kullanım ve çökme raporları.</p>
+  <p>Diğer talepler için journey.light.darkness@gmail.com adresine yazın.</p>
+
+  <h2>Silmeden sonra</h2>
+  <p>Aynı Google hesabıyla yeniden giriş yapmak yeni bir Journey hesabı açar. Önceki ilerleme geri gelmez.</p>
+  <p>Oyunu kaldırmak, oturum açılmış hesabı veya bulut kaydını silmez. Oyun içi adımları veya yukarıdaki e-posta talebini kullanın.</p>
+
+  <p><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></p>
+
+  <footer>Journey: Light &amp; Darkness · mcanererdem · <a href="delete-account.html">English</a></footer>
+</div>
+</body>
+</html>
