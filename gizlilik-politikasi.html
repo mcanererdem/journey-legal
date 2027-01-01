@@ -69,66 +69,90 @@
   <header>
     <div class="eyebrow" lang="en">Journey: Light &amp; Darkness</div>
     <h1>Gizlilik Politikası</h1>
-    <div class="updated">Son güncelleme: 1 Ağustos 2026 · <a href="privacy-policy.html">English</a></div>
+    <div class="updated">Son güncelleme: 1 Ocak 2027 · <a href="privacy-policy.html">English</a></div>
   </header>
 
-  <p>Bu politika, Journey: Light &amp; Darkness ("Uygulama", "biz") tarafından hangi verilerin, neden toplandığını ve bunları nasıl kontrol edebileceğinizi açıklar. Uygulama bağımsız bir geliştirici tarafından geliştirilmiştir ve Google Play üzerinden sunulur.</p>
+  <p>Bu politika, <strong>mcanererdem</strong> tarafından geliştirilen Journey: Light &amp; Darkness adlı Android oyununda ("oyun") kişisel verilerin nasıl işlendiğini açıklar. Bize <a href="mailto:journey.light.darkness@gmail.com">journey.light.darkness@gmail.com</a> adresinden ulaşabilirsiniz.</p>
 
-  <h2>1. Topladığımız Veriler</h2>
+  <h2>1. Misafir olarak oynamak</h2>
+  <p>Hesap açmak isteğe bağlıdır. Tek giriş yolu Google'dır. Misafir olarak oynadığınızda karakteriniz ve ilerlemeniz yalnızca cihazınızda saklanır. Hesap oluşturulmaz ve bize kayıt gönderilmez. Oyunu kaldırırsanız veya cihazınızı kaybederseniz bu ilerleme kaybolur.</p>
 
-  <h3>Hesap bilgileri</h3>
-  <p>İlerlemenizi cihazlar arasında kaydedebilmek için Uygulama, Firebase Authentication kullanır. Giriş yönteminize bağlı olarak:</p>
+  <h2>2. İşlediğimiz veriler</h2>
+  <h3>Google hesabı (isteğe bağlı)</h3>
+  <p>Tek giriş yolu Google'dır. Google ile giriş yaparsanız Firebase Authentication e-posta adresinizi, adınızı, profil fotoğrafı bağlantınızı ve Google hesap kimliğinizi alır ve size bir kullanıcı kimliği atar. Firebase güvenlik amacıyla IP adresinizi ve giriş zamanlarınızı da işler. Bu verileri hesabınızı tanımak için kullanırız. Oyunun kendisi Google adınızı veya fotoğrafınızı göstermez ve saklamaz.</p>
+  <h3>Bulut kaydı</h3>
+  <p>Oturumunuz açıkken oyun ilerlemeniz (karakter adı, kat, seviye, nitelikler, eşyalar, unvanlar, seçimler ve benzeri veriler) başka bir cihazda devam edebilmeniz için Cloud Firestore'da saklanır. Bu kaydı yalnızca sizin hesabınız okuyabilir.</p>
+  <h3>Haftalık fraksiyon savaşı</h3>
+  <p>Oturumunuz açıkken kat temizlemek ve boss yenmek haftalık puan kazandırır. Her hafta için tarafınızı, puanınızı, o günkü puanınızı, o hafta taraf değiştirip değiştirmediğinizi ve ödülü alıp almadığınızı saklarız. Bu kayıtlar hesabınıza özeldir. Puanlar ayrıca tarafınızın toplamına eklenir; bu toplam tek tek oyunculara dair bilgi içermez.</p>
+  <h3>Liderlik tablosu (isteğe bağlı)</h3>
+  <p>Liderlik tablosunda yalnızca katılmayı seçerseniz görünürsünüz. Bu durumda oturum açmış diğer oyuncular şunları görebilir:</p>
+  <ul>
+    <li>sabit bir listeden seçilen üretilmiş bir ad (karakter adınız veya Google adınız asla gösterilmez),</li>
+    <li>tarafınız,</li>
+    <li>kuşandığınız unvan,</li>
+    <li>ulaştığınız en yüksek kat ve seviye,</li>
+    <li>haftalık puanınız.</li>
+  </ul>
+  <p>Kayıt ayrıca kullanıcı kimliğinizi, katıldığınız andaki katı ve katılma ile son güncelleme zamanlarını içerir. Bunlar teknik olarak oturum açmış diğer oyuncular tarafından okunabilir. Liderlik tablosundan istediğiniz zaman ayrılabilirsiniz; ayrılınca bu kayıtlar silinir.</p>
+  <h3>Kullanım ve çökme raporları (isteğe bağlı)</h3>
+  <p>Yalnızca izninizle Firebase Analytics ve Firebase Crashlytics; oynanış olaylarını (ziyaret edilen ekranlar, oturum süresi, boss savaşları ve ölümler gibi), cihaz modelini, işletim sistemi ve uygulama sürümünü, uygulama örneği kimliğini, IP adresinden türetilen yaklaşık konumu ve çökme ayrıntılarını toplar. Bunları oyunu geliştirmek ve hataları gidermek için kullanırız.</p>
+  <h3>Uygulama yapılandırması ve güvenlik</h3>
+  <p>Oyun ayarları Firebase Remote Config'den alır ve isteklerin gerçek uygulamadan geldiğini doğrulamak için Google Play Integrity ile Firebase App Check kullanır. Bu hizmetler bir kurulum kimliğini, uygulama ve cihaz bilgilerini, IP adresinizi ve bütünlük doğrulamasını işler.</p>
+  <h3>Bildirimler</h3>
+  <p>Hatırlatmalar cihazınızda zamanlanır. Bunun için veri gönderilmez.</p>
+  <h3>Satın alma</h3>
+  <p>Bugünkü mağaza derlemesi satın alma sunmaz. Bu politika, şu anda açık olan bir satın almayı anlatmaz.</p>
+
+  <h2>3. Amaçlar ve hukuki sebepler</h2>
   <table>
-    <tr><th>Giriş yöntemi</th><th>Toplanan veri</th></tr>
-    <tr><td>Misafir (anonim)</td><td>Rastgele üretilmiş bir cihaz kimliği. Kişisel bilgi yok.</td></tr>
-    <tr><td>E-posta &amp; şifre</td><td>Sağladığınız e-posta adresi ve şifre (şifre bize hiçbir zaman görünmez — tamamen Firebase Authentication tarafından işlenir).</td></tr>
-    <tr><td>Google ile Giriş</td><td>Google'ın izin verdiği ölçüde, Google hesabınızın temel profil bilgileri (ad, e-posta adresi, profil fotoğrafı URL'si).</td></tr>
+    <tr><th>Amaç</th><th>Hukuki sebep (KVKK / GDPR)</th></tr>
+    <tr><td>Hesap, bulut kaydı, fraksiyon savaşı ve liderlik tablosu</td><td>Sözleşmenin ifası: KVKK m. 5/2-c; GDPR m. 6/1-b</td></tr>
+    <tr><td>Kullanım ve çökme raporları</td><td>Açık rıza: KVKK m. 5/1; GDPR m. 6/1-a</td></tr>
+    <tr><td>Yapılandırma, güvenlik ve kötüye kullanımın önlenmesi</td><td>Meşru menfaat: KVKK m. 5/2-f; GDPR m. 6/1-f</td></tr>
+    <tr><td>Yasal yükümlülüklerin yerine getirilmesi</td><td>Hukuki yükümlülük: KVKK m. 5/2-ç; GDPR m. 6/1-c</td></tr>
+  </table>
+  <p>Veriler oyun aracılığıyla elektronik ortamda ve otomatik yollarla toplanır. Hukuki veya benzer ölçüde önemli sonuç doğuran otomatik kararlar almayız.</p>
+
+  <h2>4. Paylaşım ve yurt dışına aktarım</h2>
+  <p>Kişisel verileri satmayız. Google, <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase</a> aracılığıyla verileri bizim adımıza işler. Oyun verileri Avrupa Birliği'nde saklanır. Google verileri Amerika Birleşik Devletleri'nde ve diğer ülkelerde de işleyebilir. Türkiye'den yapılan aktarımlar KVKK m. 9'daki, standart sözleşmeler dahil, güvencelere; diğer aktarımlar AB Standart Sözleşme Maddelerine ve AB–ABD Veri Gizliliği Çerçevesine dayanır. Bkz. <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a>.</p>
+  <p>Verileri yetkili kurumlara yalnızca kanun gerektirdiğinde açıklarız.</p>
+
+  <h2>5. Saklama süreleri</h2>
+  <table>
+    <tr><th>Veri</th><th>Süre</th></tr>
+    <tr><td>Hesap, bulut kaydı, haftalık katkı kayıtları</td><td>Hesabınızı silene kadar</td></tr>
+    <tr><td>Liderlik tablosu kayıtları</td><td>Tablodan ayrılana veya hesabınızı silene kadar</td></tr>
+    <tr><td>Taraf toplamları</td><td>Süresiz; kişisel veri içermez</td></tr>
+    <tr><td>Analitik</td><td>En fazla 14 ay</td></tr>
+    <tr><td>Çökme raporları</td><td>90 gün</td></tr>
+    <tr><td>Firebase yedekleri ve giriş günlükleri</td><td>Silmeden sonra 180 gün içinde Firebase sistemlerinden kaldırılır</td></tr>
+    <tr><td>Bize gönderdiğiniz iletiler</td><td>Talebiniz kapandıktan sonra en fazla 2 yıl</td></tr>
   </table>
 
-  <h3>Oyun ilerleme verisi</h3>
-  <p>Oyun içi profiliniz — karakter adı, kat ilerlemesi, istatistikler, envanter, verdiğiniz kararlar ve benzeri oynanış verileri — hesabınıza bağlı olarak Firebase Firestore'da saklanır, böylece ilerlemeniz cihazlar arasında senkronize edilebilir. Bu veri, oyunun açıkça diğer oyunculara gösterdiği durumlar dışında (örneğin bir liderlik tablosunda seçtiğiniz görünen ad, veya yayınlamayı tercih ettiğiniz bir düello profili) paylaşılmaz.</p>
+  <h2>6. Haklarınız</h2>
+  <p>KVKK m. 11 uyarınca kişisel verinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini ve bu işlemlerin aktarılan üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz sonucu aleyhinize bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+  <p>GDPR kapsamında verilerinize erişebilir, düzeltilmesini, silinmesini, kısıtlanmasını veya taşınmasını isteyebilir, meşru menfaate dayalı işlemeye itiraz edebilir ve rızanızı istediğiniz zaman geri alabilirsiniz. Geri alma önceki işlemeyi etkilemez.</p>
+  <p><a href="mailto:journey.light.darkness@gmail.com">journey.light.darkness@gmail.com</a> adresine yazın. En geç 30 gün içinde yanıt veririz. Kişisel Verileri Koruma Kurumuna veya bulunduğunuz ülkenin veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
 
-  <h3>Analitik ve çökme raporları</h3>
-  <p>Uygulama, kullanımını anlamak ve çökmeleri teşhis etmek için Firebase Analytics ve Firebase Crashlytics kullanır. Bu; cihaz bilgilerini (model, işletim sistemi sürümü), uygulama kullanım olaylarını (örn. hangi ekranların ziyaret edildiği, oturum süresi) ve çökme yığın izlerini kapsar. Bu veri sizi kişisel olarak tanımlamak için kullanılmaz.</p>
-
-  <h3>Reklamcılık</h3>
-  <p>Uygulama, oyun içi ödül karşılığında izlemeyi tercih edebileceğiniz isteğe bağlı ödüllü video reklamları Google AdMob aracılığıyla gösterir. AdMob, cihaz kimliklerini (Android Reklam Kimliği gibi) toplayabilir ve bunları reklam sunumu, sıklık sınırlaması ve — bölgeniz ve ayarlarınızın izin verdiği ölçüde — reklam kişiselleştirmesi için kullanabilir. Google'ın bu veriyi nasıl işlediği için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası'na</a> bakın.</p>
-
-  <h3>Uygulama içi satın almalar</h3>
-  <p>Satın almalar tamamen Google Play Billing tarafından işlenir. Ödeme bilgilerinizi (kart numaraları vb.) almayız veya saklamayız — işlemi Google gerçekleştirir ve Uygulamaya yalnızca neyin satın alındığını bildirir, böylece ilgili oyun içi ödül verilebilir.</p>
-
-  <h2>2. Bu Veriyi Neden Topluyoruz</h2>
+  <h2>7. Kontrolleriniz</h2>
   <ul>
-    <li>Bir hesap oluşturmanızı ve yeni bir cihazda veya yeniden yüklemede dahil olmak üzere ilerlemenizin kaydedilmesini sağlamak için.</li>
-    <li>Katılmayı tercih ettiğiniz isteğe bağlı sosyal/rekabetçi özellikleri (liderlik tabloları, guild'ler, düellolar) çalıştırmak için.</li>
-    <li>Oyunun hangi bölümlerinin iyi çalıştığını anlamak ve hataları düzeltmek için.</li>
-    <li>Uygulamanın ücretsiz oyun modelini isteğe bağlı ödüllü reklamlar ve uygulama içi satın almalarla desteklemek için.</li>
+    <li>Raporları açmak veya kapatmak: Merkez → Çadır → Gizlilik → Kullanım ve çökme raporları.</li>
+    <li>Hesabınızı silmek: Merkez → Çadır → Hesap → Hesabı Sil. Bkz. <a href="hesap-silme.html">hesap silme</a>.</li>
+    <li>Misafir ilerlemesini silmek: Merkez → Çadır → Hesap → Verilerimi sil.</li>
   </ul>
 
-  <h2>3. Veri Paylaşımı</h2>
-  <p>Verinizi satmıyoruz. Veri, her biri kendi gizlilik politikası kapsamında işlem yapan şu üçüncü taraf hizmetler tarafından işlenir:</p>
-  <ul>
-    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase</a> (Authentication, Firestore, Analytics, Crashlytics, Remote Config) — Google</li>
-    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a> — Google</li>
-    <li><a href="https://support.google.com/googleplay/answer/12328962" target="_blank" rel="noopener">Google Play Billing</a> — Google</li>
-  </ul>
+  <h2>8. Çocuklar</h2>
+  <p>Oyun 13 yaşından küçük çocuklara yönelik değildir. Bir çocuğun bize kişisel veri verdiğini düşünüyorsanız bize ulaşın, veriyi silelim.</p>
 
-  <h2>4. Seçimleriniz</h2>
-  <p>Hesabınızı ve tüm ilişkili oyun verilerinizi istediğiniz zaman Uygulama içinden silebilirsiniz: <strong>Ayarlar → Hesap → Hesabı Sil</strong>. Bu, profilinizi sistemlerimizden kalıcı olarak kaldırır. Hesap silindikten sonra elimizde kalabilecek veriler hakkında sorularınız varsa aşağıdaki bilgilerle bize ulaşın.</p>
+  <h2>9. Güvenlik</h2>
+  <p>Veriler şifreli bağlantılarla iletilir ve erişim kuralları özel verileri yalnızca sahibine açar. Hiçbir sistem tamamen güvenli değildir.</p>
 
-  <h2>5. Çocukların Gizliliği</h2>
-  <p>Journey: Light &amp; Darkness, stilize fantastik şiddet içerir ve çocuklara yönelik değildir. 13 yaşından küçüklerin kullanımına yönelik değildir ve 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi sağladığını düşünüyorsanız lütfen bizimle iletişime geçin, bu bilgiyi kaldıracağız.</p>
+  <h2>10. Değişiklikler</h2>
+  <p>Güncellemeleri burada yayımlar ve yukarıdaki tarihi değiştiririz. Önemli değişiklikleri oyun içinde bildirir, gerektiğinde yeniden onay isteriz.</p>
 
-  <h2>6. Veri Güvenliği</h2>
-  <p>Oyun verisi, yalnızca kendi hesabınızın verisine erişimi kısıtlayan Firebase Security Rules ile korunur. Hiçbir iletim veya saklama yöntemi %100 güvenli değildir, ancak bilgilerinizi korumak için makul, sektör standardı önlemler alıyoruz.</p>
+  <p><a href="hesap-silme.html">Hesabınızı silin</a> · <a href="kullanim-kosullari.html">Kullanım Koşulları</a></p>
 
-  <h2>7. Bu Politikadaki Değişiklikler</h2>
-  <p>Uygulama geliştikçe bu politikayı güncelleyebiliriz. Önemli değişiklikler, yukarıdaki "Son güncelleme" tarihinin güncellenmesiyle yansıtılacaktır. Bir değişiklikten sonra Uygulamayı kullanmaya devam etmeniz, güncellenen politikanın kabulü anlamına gelir.</p>
-
-  <h2>8. İletişim</h2>
-  <p>Bu politika veya verileriniz hakkındaki sorularınızı şu adrese gönderebilirsiniz: <a href="mailto:mcanererdem@gmail.com">mcanererdem@gmail.com</a></p>
-
-  <footer>Journey: Light &amp; Darkness — bağımsız bir geliştirici tarafından geliştirilmiş Android oyunu. · <a href="privacy-policy.html">English</a></footer>
+  <footer>Journey: Light &amp; Darkness · mcanererdem · <a href="privacy-policy.html">English</a></footer>
 </div>
 </body>
 </html>
